@@ -1,2 +1,5 @@
-# Average-of-list
-This Python program finds the sum of the first n natural numbers.
+numbers = [10, 20, 30, 40, 50]
+
+average = sum(numbers) / len(numbers)
+
+print("Average =", average)
